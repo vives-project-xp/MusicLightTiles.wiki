@@ -70,6 +70,13 @@ ports:
   - 8081:80
 ```
 
+#### How can I use the backend api?
+
+The backend has a WebSocket api that can be used to communicate with the tiles.
+It is available at `ws://localhost:3000`.
+
+You can find the documentation for the api [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Api).
+
 ## Development
 
 // TODO: Add development information
