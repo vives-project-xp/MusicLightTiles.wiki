@@ -3,11 +3,11 @@
 This wiki contains all the information you need to know about the MusicLightTiles project.  
 
 This wiki is split into multiple files.
-- [Home](Home.md): This file, contains information about the wiki.
-- [Firmware](Firmware.md): Contains information about the firmware.
-- [Hardware](Hardware.md): Contains information about the hardware.
-- [Server](Server.md): Contains information about the server.
-- [Repository](Repository.md): Contains information about the repository.
+- [Home](https://github.com/vives-project-xp/MusicLightTiles/wiki): This file, contains information about the wiki.
+- [Firmware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Firmware): Contains information about the firmware.
+- [Hardware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Hardware): Contains information about the hardware.
+- [Server](https://github.com/vives-project-xp/MusicLightTiles/wiki/Server): Contains information about the server.
+- [Repository](https://github.com/vives-project-xp/MusicLightTiles/wiki/Repository): Contains information about the repository.
 
 Most files are split into 2 sections: 
 
