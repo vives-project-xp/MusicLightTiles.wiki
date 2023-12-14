@@ -6,8 +6,6 @@
     2. [Configuration](#configuration)
     3. [Deployment](#deployment)
     4. [F.A.Q.](#faq)
-        1. [How can I add more sounds/songs?](#how-can-i-add-more-soundssongs)
-        2. [How can I configure/change DEMO mode?](#how-can-i-configurechange-demo-mode)
 3. [Development](#development)
 
 ## About
