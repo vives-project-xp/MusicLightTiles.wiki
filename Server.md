@@ -45,7 +45,8 @@ If you filled in all the values, you can go to the next section to learn how to 
 
 ### Deployment
 
-> [!NOTE]: Make sure you are in the `server` folder in the repository you cloned before continuing.  
+> [!NOTE]
+> Make sure you are in the `server` folder in the repository you cloned before continuing.  
 
 If you have installed Docker and configured the server, you can now deploy the server.  
 To do this, run the following command in your terminal:  
