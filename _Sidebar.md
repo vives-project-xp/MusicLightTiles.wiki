@@ -1,5 +1,0 @@
-- [Home](Home.md)
-- [Hardware](Development/Hardware.md)
-- [Firmware](Development/Firmware.md)
-- [Server](Development/Server.md)
-- [Repository](Development/Repository.md)
