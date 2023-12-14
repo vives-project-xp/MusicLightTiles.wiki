@@ -1,5 +1,7 @@
 **Welcome to the MusicLightTiles wiki!**
 
+// TODO: Rewrite the home page
+
 This wiki contains all the information you need to know about the MusicLightTiles project.  
 
 This wiki is split into multiple files.
