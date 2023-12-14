@@ -1,14 +1,19 @@
 ## Contents
 
-1. [Production](#production)
+1. [About](#about)
+2. [Production](#production)
     1. [Prerequisites](#prerequisites)
     2. [Configuration](#configuration)
     3. [Deployment](#deployment)
     4. [F.A.Q.](#faq)
         1. [How can I add more sounds/songs?](#how-can-i-add-more-soundssongs)
         2. [How can I configure/change DEMO mode?](#how-can-i-configurechange-demo-mode)
-2. [Development](#development)
-    1. [Prerequisites](#prerequisites-1)
+3. [Development](#development)
+
+## About
+
+The firmware is the software that runs on the ESP32 in the tile.
+It is responsible for controlling the LEDs, playing sounds, detecting presence, etc.
 
 ## Production
 
@@ -123,9 +128,4 @@ Finally, you will need to rebuild and upload the firmware to the ESP32, as expla
 
 ## Development
 
-> [!NOTE]
-> This section is still under construction, so it might not be complete.
-
-### Prerequisites
-
-### ...
+// TODO: Add development information
