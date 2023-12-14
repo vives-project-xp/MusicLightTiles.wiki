@@ -124,6 +124,14 @@ If you want to change the color of the LEDs when no one is standing on the tile,
 
 Finally, you will need to rebuild and upload the firmware to the ESP32, as explained in the [Deployment](#deployment) section. 
 
+#### How can I control the tile using MQTT?
+
+To control the tile using MQTT, you will need to place the tile in MQTT mode.
+To do this, switch the mode switch to `ON` and restart the tile or reboot the ESP32.
+
+After you have placed the tile in MQTT mode, you can control the tile using its MQTT topics.
+The documentation for MQTT can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Mqtt).
+
 ## Development
 
 // TODO: Add development information
