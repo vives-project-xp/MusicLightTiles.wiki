@@ -1,5 +1,5 @@
 > [!NOTE]
-> This wiki is still under construction, so it might not be complete.
+> This wiki is still under construction, so it might not be complete.  
 > If you find any errors or have any suggestions, please let me know by creating an issue or pull request.
 
 **This project is made by students of Hogeschool Vives.**  
