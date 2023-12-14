@@ -123,6 +123,9 @@ Finally, you will need to rebuild and upload the firmware to the ESP32, as expla
 
 ## Development
 
+> [!NOTE]
+> This section is still under construction, so it might not be complete.
+
 ### Prerequisites
 
 ### ...
