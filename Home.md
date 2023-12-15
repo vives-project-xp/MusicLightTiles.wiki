@@ -1,39 +1,39 @@
 ## 👋 Welcome to the MusicLightTiles wiki!
 
-This wiki contains all the information you need to know to get started with the MusicLightTiles project.
-Make sure to also check out the [README]() for an introduction and overview of the project.
+This wiki contains all the information you need to know to get started with the MusicLightTiles project.  
+Make sure to also check out the [README](https://github.com/vives-project-xp/MusicLightTiles) for an introduction and overview of the project.  
 
 ## 📖 Getting started
 
-This wiki contains quite a lot of information, so it might be a bit overwhelming at first.
-To help you get started, we have split the wiki into 2 different parts:
+This wiki contains quite a lot of information, so it might be a bit overwhelming at first.  
+To help you get started, we have split the wiki into 2 different parts:  
 
 - [User documentation](#-user-documentation)
 - [Developer documentation](#-developer-documentation)
 
-## 📋 User documentation
+## 📄 User documentation
 
-The user documentation contains all the information you need to know to get started with the project.
-It contains information about the hardware, firmware, server, etc.
+The user documentation contains all the information you need to know to get started with the project.  
+It contains information about the hardware, firmware, server, etc.  
 
-The user documentation can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Built-Guide).
+The user documentation can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Built-Guide).  
 
 ## 📚 Developer documentation
 
-The developer documentation contains all the information you need to know to work on the project.
-It contains information about the hardware, firmware, server, etc.
+The developer documentation contains all the information you need to know to work on the project.   
+It contains information about the hardware, firmware, server, etc.  
 
 The developer documentation is split into multiple parts:
 
-- [Repository](https://github.com/vives-project-xp/MusicLightTiles/wiki/Repository) 
+- [Repository](https://github.com/vives-project-xp/MusicLightTiles/wiki/Repository) - 
   This part contains information about the repository structure and how to work with it.
-- [Hardware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Hardware)
+- [Hardware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Hardware) - 
   This part contains information about the hardware and how to work with it.
-- [Firmware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Firmware)
+- [Firmware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Firmware) - 
   This part contains information about the firmware and how to work with it.
-- [Server](https://github.com/vives-project-xp/MusicLightTiles/wiki/Server)
+- [Server](https://github.com/vives-project-xp/MusicLightTiles/wiki/Server) - 
   This part contains information about the server and how to work with it.
-- [MQTT](https://github.com/vives-project-xp/MusicLightTiles/wiki/MQTT)
+- [MQTT](https://github.com/vives-project-xp/MusicLightTiles/wiki/MQTT) - 
   This part contains information about the MQTT protocol and how to work with it.
-- [API](https://github.com/vives-project-xp/MusicLightTiles/wiki/API)
+- [API](https://github.com/vives-project-xp/MusicLightTiles/wiki/API) - 
   This part contains information about the API and how to work with it.
