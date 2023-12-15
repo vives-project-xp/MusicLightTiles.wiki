@@ -31,7 +31,7 @@ There are 2 types of messages:
   - server actions (messages from the server to the client)
   - client actions (messages from the client to the server)
 
-The content of the messages is different for each action, but all messages follow the same base format.
+The content of the messages is different for each action, but all messages follow the same base format.  
 
 __The base format of a message is a JSON object with the following properties:__
 
@@ -42,18 +42,18 @@ __The base format of a message is a JSON object with the following properties:__
 | `tile(s)` | String | The name of the tile or a list of names of tiles. |
 | `args` | Object | (optional) The arguments for the action. |
 
-The tile(s) property can be `tile` or `tiles`, depending on the action.
-The args property is optional, not all actions have arguments.
+The tile(s) property can be `tile` or `tiles`, depending on the action.  
+The args property is optional, not all actions have arguments.  
 
 ## Client Actions (client -> server)
 
-The client actions are sent by the client to the control server.
+The client actions are sent by the client to the control server.  
 There are 3 actions the client can perform:
 
 ### Subscribe
 
-This action is used to subscribe to different things, like the list of tiles or the state of tiles.
-The control server will respond with the current state of the tiles or the current list of tiles.
+This action is used to subscribe to different things, like the list of tiles or the state of tiles.  
+The control server will respond with the current state of the tiles or the current list of tiles.  
 
 __The `subscribe` action has the following properties:__
 
@@ -72,7 +72,7 @@ __Example of a `subscribe` action for the list of tiles:__
 }
 ```
 
-Responds for this action can be found [here](#tiles).
+Responds for this action can be found [here](#tiles).  
 
 __Example of a `subscribe` action for the state of tiles:__
 
@@ -84,12 +84,12 @@ __Example of a `subscribe` action for the state of tiles:__
 }
 ```
 
-Responds for this action can be found [here](#state).
+Responds for this action can be found [here](#state).  
 
 ### Unsubscribe
 
-This action is used to unsubscribe from different things, like the list of tiles or the state of tiles.
-The control server will stop sending updates for the specified subscription.
+This action is used to unsubscribe from different things, like the list of tiles or the state of tiles.  
+The control server will stop sending updates for the specified subscription.  
 
 __The `unsubscribe` action has the following properties:__
 
@@ -118,13 +118,13 @@ __Example of a `unsubscribe` action for the state of tiles:__
 }
 ```
 
-The control server will not respond to these actions, but will stop sending updates for the specified subscription.
+The control server will not respond to these actions, but will stop sending updates for the specified subscription.  
 
 ### Command
 
-This action is used to send commands to tiles.
-The control server will send these commands to the tiles.
-There are multiple types of commands, but they all have the same base.
+This action is used to send commands to tiles.  
+The control server will send these commands to the tiles.  
+There are multiple types of commands, but they all have the same base.  
 
 __The base command has the following properties:__
 
@@ -148,7 +148,7 @@ __Example of a base command:__
 
 #### System
 
-The `system` command type is used to send system commands to the tiles.
+The `system` command type is used to send system commands to the tiles.  
 
 __The `args` object for the `system` command type has the following properties:__
 
@@ -157,7 +157,7 @@ __The `args` object for the `system` command type has the following properties:_
 | `reboot` | Boolean | Whether the device should reboot or not. |
 | `ping` | Boolean | Whether the device should send its uptime every change or not. |
 
-These properties are optional. If a property is not specified, the server will not change the value of that property.
+These properties are optional. If a property is not specified, the server will not change the value of that property.  
 
 __Example of a `system` command:__
 
@@ -175,7 +175,7 @@ __Example of a `system` command:__
 
 #### Audio
 
-The `audio` command type is used to send audio commands to the tiles.
+The `audio` command type is used to send audio commands to the tiles.  
 
 __The `args` object for the `audio` command type has the following properties:__
 
@@ -186,7 +186,7 @@ __The `args` object for the `audio` command type has the following properties:__
 | `sound` | String | The sound the device should play. |
 | `volume` | Number | The volume the device should set. (0 - 100%) |
 
-These properties are optional. If a property is not specified, the server will not change the value of that property.
+These properties are optional. If a property is not specified, the server will not change the value of that property.  
 
 __Example of an `audio` command:__
 
@@ -206,7 +206,7 @@ __Example of an `audio` command:__
 
 #### Light
 
-The `light` command type is used to send light commands to the tiles.
+The `light` command type is used to send light commands to the tiles.  
 
 __The `args` object for the `light` command type has the following properties:__
 
@@ -215,7 +215,7 @@ __The `args` object for the `light` command type has the following properties:__
 | `brightness` | Number | The brightness the device should set. (0 - 255) |
 | `pixels` | Array | The list of colors of each pixel, should have a format of {r: 0, g: 0, b: 0, w:0} for each pixel. |
 
-These properties are optional. If a property is not specified, the server will not change the value of that property.
+These properties are optional. If a property is not specified, the server will not change the value of that property.  
 
 __Example of a `light` command:__
 
@@ -246,13 +246,13 @@ __Example of a `light` command:__
 
 ## Server Actions (server -> client)
 
-The server actions are sent by the control server to the client.
-There are 3 actions the server can perform:
+The server actions are sent by the control server to the client.  
+There are 3 actions the server can perform:  
 
 ### Welcome
 
-This action is used to send a welcome message to new clients.
-When the client connects to the control server, the control server will send a welcome message to the client.
+This action is used to send a welcome message to new clients.  
+When the client connects to the control server, the control server will send a welcome message to the client.  
 
 __The `welcome` action has the following properties:__
 
@@ -270,11 +270,11 @@ __Example of a `welcome` action:__
 
 ### Tiles
 
-This action is used to send a list of all tiles connected to the control server.
-When the client connects to the control server, the control server will send a list of all available tiles. (This also includes tiles that are offline)
-If the server doesn't have any tiles to send, this initial message will not be sent.
-After the client has received this list, the control server will only send updates when a tile is added or removed.
-This action is sent as a response to a [subscribe](#subscribe) action with the `type` set to `tiles`.
+This action is used to send a list of all tiles connected to the control server.  
+When the client connects to the control server, the control server will send a list of all available tiles (This also includes tiles that are offline).  
+If the server doesn't have any tiles to send, this initial message will not be sent.  
+After the client has received this list, the control server will only send updates when a tile is added or removed.  
+This action is sent as a response to a [subscribe](#subscribe) action with the `type` set to `tiles`.  
 
 __The `tiles` action has the following properties:__
 
@@ -316,10 +316,10 @@ __Example of a `tiles` action when a tile is removed:__
 
 ### State
 
-This action is used to send updates about the state of the tiles.
-The control server will send these updates when a tile changes its state.
-There are multiple types of updates, but they all have the same base.
-This action is sent as a response to a [subscribe](#subscribe) action with the `type` set to `state`.
+This action is used to send updates about the state of the tiles.  
+The control server will send these updates when a tile changes its state.  
+There are multiple types of updates, but they all have the same base.  
+This action is sent as a response to a [subscribe](#subscribe) action with the `type` set to `state`.  
 
 __The tile state is sent as a JSON object with the following properties:__
 
@@ -343,8 +343,8 @@ __Example of a base state update:__
 
 #### Online
 
-The `online` update type is used to send the online state of the tile.
-This update type is sent when the online state of the tile changes.
+The `online` update type is used to send the online state of the tile.  
+This update type is sent when the online state of the tile changes.  
 
 __The `state` object for the `online` update type has the following properties:__
 
@@ -367,8 +367,8 @@ __Example of an `online` state update:__
 
 #### System
 
-The `system` update type is used to send system updates to the client.
-This update type is sent when the system state of the tile changes.
+The `system` update type is used to send system updates to the client.  
+This update type is sent when the system state of the tile changes.  
 
 __The `state` object for the `system` update type has the following properties:__
 
@@ -399,8 +399,8 @@ __Example of a `system` state update:__
 
 #### Audio
 
-The `audio` update type is used to send audio updates to the client.
-This update type is sent when the audio state of the tile changes.
+The `audio` update type is used to send audio updates to the client.  
+This update type is sent when the audio state of the tile changes.  
 
 __The `state` object for the `audio` update type has the following properties:__
 
@@ -429,8 +429,8 @@ __Example of an `audio` state update:__
 
 #### Light
 
-The `light` update type is used to send light updates to the client.
-This update type is sent when the light state of the tile changes.
+The `light` update type is used to send light updates to the client.  
+This update type is sent when the light state of the tile changes.  
 
 __The `state` object for the `light` update type has the following properties:__
 
@@ -468,8 +468,8 @@ __Example of a `light` state update:__
 
 #### Presence
 
-The `presence` update type is used to send presence updates to the client.
-This update type is sent when the presence state of the tile changes.
+The `presence` update type is used to send presence updates to the client.  
+This update type is sent when the presence state of the tile changes.  
 
 __The `state` object for the `presence` update type has the following properties:__
 
@@ -492,8 +492,8 @@ __Example of a `presence` state update:__
 
 #### Full
 
-The `full` update type is used to send the full state of the tile.
-This update type is sent when the client first subscribes to the state of a tile.
+The `full` update type is used to send the full state of the tile.  
+This update type is sent when the client first subscribes to the state of a tile.  
 
 __The `state` object for the `full` update type has the following properties:__
 
