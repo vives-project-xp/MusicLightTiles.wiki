@@ -37,8 +37,6 @@ It houses the electronics and the LEDs that make the tiles work.
 
 TODO: ADD HARDWARE SECTION
 
-### Components
-
 ## Firmware
 
 The firmware is the software that runs on the hardware.

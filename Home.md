@@ -16,7 +16,7 @@ To help you get started, we have split the wiki into 2 different parts:
 The user documentation contains all the information you need to know to get started with the project.
 It contains information about the hardware, firmware, server, etc.
 
-The user documentation can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Built-guide).
+The user documentation can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Built-Guide).
 
 ## 📚 Developer documentation
 
