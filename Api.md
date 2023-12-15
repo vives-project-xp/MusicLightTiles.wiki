@@ -21,6 +21,9 @@
 
 ## About
 
+> [!IMPORTANT]
+> This document is part of the developer documentation.
+
 This document describes this project's api implementation.  
 This project uses a websocket api to create a connection between the control server and the client(s).  
 The websocket api is used to send messages between the control server and the client(s).  
