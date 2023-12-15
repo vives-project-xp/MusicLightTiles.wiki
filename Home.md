@@ -1,26 +1,39 @@
-**Welcome to the MusicLightTiles wiki!**
+## 👋 Welcome to the MusicLightTiles wiki!
 
-// TODO: Rewrite the home page
+This wiki contains all the information you need to know to get started with the MusicLightTiles project.
+Make sure to also check out the [README]() for an introduction and overview of the project.
 
-This wiki contains all the information you need to know about the MusicLightTiles project.  
+## 📖 Getting started
 
-This wiki is split into multiple files.
-- [Home](https://github.com/vives-project-xp/MusicLightTiles/wiki): This file, contains information about the wiki.
-- [Firmware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Firmware): Contains information about the firmware.
-- [Hardware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Hardware): Contains information about the hardware.
-- [Server](https://github.com/vives-project-xp/MusicLightTiles/wiki/Server): Contains information about the server.
-- [Repository](https://github.com/vives-project-xp/MusicLightTiles/wiki/Repository): Contains information about the repository.
+This wiki contains quite a lot of information, so it might be a bit overwhelming at first.
+To help you get started, we have split the wiki into 2 different parts:
 
-Most files are split into 2 sections: 
+- [User documentation](#-user-documentation)
+- [Developer documentation](#-developer-documentation)
 
-#### Production
+## 📋 User documentation
 
-  The production sections contain information on how to use the project.  
-  This includes how to build the firmware, how to configure the firmware, how to build the hardware, etc.  
-  If you just want to use the project, you should read these sections.  
+The user documentation contains all the information you need to know to get started with the project.
+It contains information about the hardware, firmware, server, etc.
 
-#### Development
+The user documentation can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Built-guide).
 
-  The development sections contain information on how to contribute to the project.  
-  This includes how the firmware works, how to edit the hardware design, etc.  
-  If you want to contribute to the project, you should read these sections.  
+## 📚 Developer documentation
+
+The developer documentation contains all the information you need to know to work on the project.
+It contains information about the hardware, firmware, server, etc.
+
+The developer documentation is split into multiple parts:
+
+- [Repository](https://github.com/vives-project-xp/MusicLightTiles/wiki/Repository) 
+  This part contains information about the repository structure and how to work with it.
+- [Hardware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Hardware)
+  This part contains information about the hardware and how to work with it.
+- [Firmware](https://github.com/vives-project-xp/MusicLightTiles/wiki/Firmware)
+  This part contains information about the firmware and how to work with it.
+- [Server](https://github.com/vives-project-xp/MusicLightTiles/wiki/Server)
+  This part contains information about the server and how to work with it.
+- [MQTT](https://github.com/vives-project-xp/MusicLightTiles/wiki/MQTT)
+  This part contains information about the MQTT protocol and how to work with it.
+- [API](https://github.com/vives-project-xp/MusicLightTiles/wiki/API)
+  This part contains information about the API and how to work with it.
