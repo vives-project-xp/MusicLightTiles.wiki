@@ -126,7 +126,7 @@ You can now go to the next section to learn how to configure the server.
 
 ### Configuration
 
-After you have navigated to the `server` folder, you will need to configure the server. 
+After you have navigated to the `server` folder, you will need to configure the server.  
 To do this, copy the `copy.env` file to `.env` and fill in the values as follows:
 
 - `MQTT_SERVER`: The IP address or hostname of the MQTT server.
@@ -170,17 +170,17 @@ TODO: ADD HARDWARE F.A.Q.
 #### How can I add more sounds/songs?
 
 To add more sounds/songs, you will need to add them to the `mp3` folder on the microSD card with a filename in the format `xxxx.mp3`, where `xxxx` is a number between 0000 and 9999 following the previous song's number.  
-For example, if the last song is `0003.mp3`, the next song should be `0004.mp3`.
-Make sure you do this one by one in order, as the mp3-player will look at the order in which the files where added to the microSD card.
-If you want to insert a song between two existing songs, you will need to rename all the songs after the new song, and add them back again in the correct order.
+For example, if the last song is `0003.mp3`, the next song should be `0004.mp3`.  
+Make sure you do this one by one in order, as the mp3-player will look at the order in which the files where added to the microSD card.  
+If you want to insert a song between two existing songs, you will need to rename all the songs after the new song, and add them back again in the correct order.  
 
 Then, you will need to add the name of the song to the end of the `songs` array in the `src/main.cpp` file (if you add multiple songs, make sure to add them in the same order as the filenames).  
 
-Finally, you will need to rebuild and upload the firmware to the ESP32, as explained in the [Deployment](#deployment) section.
+Finally, you will need to rebuild and upload the firmware to the ESP32, as explained in the [Deployment](#deployment) section.  
 
 #### How can I configure/change DEMO mode?
 
-To configure DEMO mode, you will need to edit the `demo_setup` function in the `src/main.cpp` file.
+To configure DEMO mode, you will need to edit the `demo_setup` function in the `src/main.cpp` file.  
 Values you can change are:
 
 - `sound`: The sound to play in DEMO mode. (Can be found in the `sounds` variable at the top of the file.)
@@ -188,7 +188,7 @@ Values you can change are:
 - `audio_loop`: Whether or not to loop the sound. (Can be `true` or `false`.)
 - `brightness`: The brightness of the LEDs. (Can be a value between 0 and 255, where 0 is 0% and 255 is 100%.)
 
-To change the color of the LEDs, you will need to edit the `demo_loop` function in the `src/main.cpp` file.
+To change the color of the LEDs, you will need to edit the `demo_loop` function in the `src/main.cpp` file.  
 
 If you want to change the color of the LEDs when someone is standing on the tile, you will need to change the following code:
 ```cpp
@@ -224,18 +224,18 @@ Finally, you will need to rebuild and upload the firmware to the ESP32, as expla
 
 #### How can I control the tile using MQTT?
 
-To control the tile using MQTT, you will need to place the tile in MQTT mode.
-To do this, switch the mode switch to `ON` and restart the tile or reboot the ESP32.
+To control the tile using MQTT, you will need to place the tile in MQTT mode.  
+To do this, switch the mode switch to `ON` and restart the tile or reboot the ESP32.  
 
-After you have placed the tile in MQTT mode, you can control the tile using its MQTT topics.
-The documentation for MQTT can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Mqtt).
+After you have placed the tile in MQTT mode, you can control the tile using its MQTT topics.  
+The documentation for MQTT can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Mqtt).  
 
 ### Server
 
 #### How do I change the port of the backend?
 
-Open the `compose.yaml` file and change the first number in the `ports` section of the backend service.
-An example for changing the port from `3000` to `3001`:
+Open the `compose.yaml` file and change the first number in the `ports` section of the backend service.  
+An example for changing the port from `3000` to `3001`:  
 
 ```yaml
 ports:
