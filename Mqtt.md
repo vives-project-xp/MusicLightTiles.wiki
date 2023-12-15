@@ -18,6 +18,9 @@
 
 ## About
 
+> [!IMPORTANT]
+> This document is part of the developer documentation.
+
 This document describes the way MQTT is used in this project.
 
 ## MQTT Topics
