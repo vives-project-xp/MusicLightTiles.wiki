@@ -116,7 +116,7 @@ Here is a step by step guide on how to build a tile (hardware only):
 2. Clean the 3d models.
 3. Solder the components to each other (see electrical diagram, everything except the ledstrip, aluminium tape and everything that comes before the dc-dc step down).
 4. Place the components in the insert (3d print).
-5. Lay all the base parts on the wooden board and mark the holes.
+5. Lay all the base parts on the wooden board and mark the holes, also mark the big square in the middle (this is where the insert will go).
 6. Drill the holes in the wooden board.
 7. Cut the seal strip to size and place it in the base parts.
 8. Cut the aluminium tape to size and place it in the base parts.
@@ -202,7 +202,7 @@ Here is a step by step guide on how to build a tile (hardware only):
 2. Clean the 3d models.
 3. Solder the components to each other (see electrical diagram, everything except the ledstrip, aluminium tape and everything that comes before the dc-dc step down).
 4. Place the components in the insert (3d print).
-5. Lay all the base parts on the wooden board and mark the holes.
+5. Lay all the base parts on the wooden board and mark the holes, also mark the big square in the middle (this is where the insert will go).
 6. Drill the holes in the wooden board.
 7. Cut the seal strip to size and place it in the base parts.
 8. Cut the aluminium tape to size and place it in the base parts.
