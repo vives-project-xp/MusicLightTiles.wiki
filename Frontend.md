@@ -9,7 +9,7 @@
 > This document is part of the developer documentation.
 
 > [!IMPORTANT]
-> Due to the limited time, the frontend is not finished yet.  
+> Due to time constraints, the frontend is not finished yet.
 > Because of this, the frontend documentation is also not finished yet.  
 > You can find the frontend code in the [feature/frontend](https://github.com/vives-project-xp/MusicLightTiles/tree/feature/frontend) branch.  
 
