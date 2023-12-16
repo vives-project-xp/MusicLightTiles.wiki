@@ -17,9 +17,13 @@ The repository is structured as follows:
 .
 ├── .github
 ├── docs
+|   ├── datasheets
+|   ├── flowcharts
 ├── firmware
 ├── hardware
+│   ├── prototype
 │   ├── v1
+│   ├── v1.5
 │   └── v2
 ├── img
 ├── scripts
