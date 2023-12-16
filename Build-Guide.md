@@ -302,6 +302,8 @@ If you want to insert a song between two existing songs, you will need to rename
 
 Then, you will need to add the name of the song to the end of the `songs` array in the `src/main.cpp` file (if you add multiple songs, make sure to add them in the same order as the filenames).  
 
+More information about the mp3-player can be found [here](https://github.com/vives-project-xp/MusicLightTiles/blob/develop/docs/Datasheets/MP3_Player.pdf).  
+
 Finally, you will need to rebuild and upload the firmware to the ESP32, as explained in the [Deployment](#deployment) section.  
 
 #### How can I configure/change DEMO mode?

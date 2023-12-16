@@ -140,6 +140,7 @@ You should now have a working tile (hardware only).
 
 **Electrical diagram**
 - Added 2 diodes and a pullup resistor to the data line of the ledstrip. (Because the signal had 3,3v high instead of 5v high, causing the ledstrip to not work properly.)
+Note: This is not the proper way to convert 3,3v to 5v, but it works for now.
 
 #### Components
 
