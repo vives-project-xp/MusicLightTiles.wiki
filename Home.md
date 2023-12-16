@@ -13,12 +13,18 @@ To help you get started, we have split the wiki into 2 different parts:
 
 ## 📄 User documentation
 
+Latest Hardware version: `v1.5`  
+Latest Firmware version: `v1.0`
+
 The user documentation contains all the information you need to know to get started with the project.  
 It contains information about the hardware, firmware, server, etc.  
 
 The user documentation can be found [here](https://github.com/vives-project-xp/MusicLightTiles/wiki/Build-Guide).  
 
 ## 📚 Developer documentation
+
+Latest Hardware version: `v2.0`  
+Latest Firmware version: `v1.0`
 
 The developer documentation contains all the information you need to know to work on the project.   
 It contains information about the hardware, firmware, server, etc.  
