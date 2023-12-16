@@ -14,7 +14,11 @@
     1. [Prerequisites](#prerequisites-1)
     2. [Configuration](#configuration-1)
     3. [Deployment](#deployment-1)
-5. [F.A.Q.](#faq)
+5. [Scripts](#scripts)
+    1. [Prerequisites](#prerequisites-2)
+    2. [Configuration](#configuration-2)
+    3. [Running the script](#running-the-script)
+6. [F.A.Q.](#faq)
     1. [Firmware](#firmware-1)
     2. [Server](#server-1)
 
@@ -181,7 +185,7 @@ You may now go to the next section to learn how to deploy the server.
 ## Server
 
 > [!NOTE]
-> If you want to use the tiles in DEMO mode, you can skip this section.  
+> If you only want to use the tiles in DEMO mode, you can skip this section.  
 > More info about the different modes can be found [here](TODO: ADD LINK TO README SECTION).  
 
 > [!IMPORTANT]
@@ -233,6 +237,54 @@ For more information about the backend api, you can go to the [API](https://gith
 This concludes the server section of the build guide.
 You should now have a working MusicLightTiles project.
 If you have any questions, look at the [F.A.Q.](#faq) section below, or ask your question in the [Discussions](https://github.com/vives-project-xp/MusicLightTiles/discussions) section of the repository.
+
+## Scripts
+
+> [!NOTE]
+> If you only want to use the tiles in DEMO mode, you can skip this section.  
+> More info about the different modes can be found [here](TODO: ADD LINK TO README SECTION).  
+
+There is a test script in the `scripts` folder of the repository.
+This script can be used to test a tile in MQTT mode and look if it is working correctly.
+
+### Prerequisites
+
+This script is written in [Python](https://www.python.org/).
+You can find instructions on how to install Python by following the link above.
+
+After you have installed Python, you will need to install the needed libraries from the `requirements.txt` file.
+To do this, run the following command in your terminal:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Configuration
+
+After you have installed the needed libraries, you will need to configure the script.
+To do this, copy the `copy.env` file to `.env` and fill in the values as follows:
+
+- `MQTT_HOST`: The IP address or hostname of the MQTT broker.
+- `MQTT_PORT`: The port of the MQTT broker.
+- `MQTT_USER`: The username to use when connecting to the MQTT broker.
+- `MQTT_PASSWORD`: The password to use when connecting to the MQTT broker.
+- `MQTT_BASE_TOPIC`: The base topic the tiles use when publishing and subscribing to MQTT topics, should be the same as what you configured for the tiles.
+
+If you filled in all the values, you can go to the next section to learn how to run the script.
+
+### Running the script
+
+If you have installed Python and configured the script, you can now run the script.
+To do this, run the following command in your terminal:
+
+```bash
+python scripts/test.py
+```
+
+If everything went well, you should now see the script running in the terminal.
+You can now follow the instructions in the terminal to test the tile.
+
+After the test is finished, you can see the results in the terminal.
 
 ## F.A.Q.
 
