@@ -43,3 +43,5 @@ The developer documentation is split into multiple parts:
   This part contains information about the MQTT protocol and how to work with it.
 - [API](https://github.com/vives-project-xp/MusicLightTiles/wiki/API) - 
   This part contains information about the API and how to work with it.
+- [Scripts](https://github.com/vives-project-xp/MusicLightTiles/wiki/Scripts) - 
+  This part contains information about the scripts and how to work with them.
