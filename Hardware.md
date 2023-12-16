@@ -1,6 +1,23 @@
 ## Contents
 
 1. [About](#about)
+2. [Prerequisites](#prerequisites)
+3. [Folder structure](#folder-structure)
+4. [Versions](#versions)
+    1. [V1.0](#v10)
+        1. [Components](#components)
+        2. [Electrical diagram](#electrical-diagram)
+        3. [Needed tools](#needed-tools)
+        4. [How to build](#how-to-build)
+    2. [V1.5](#v15)
+        1. [Changes](#changes)
+        2. [Components](#components-1)
+        3. [Electrical diagram](#electrical-diagram-1)
+        4. [Needed tools](#needed-tools-1)
+        5. [How to build](#how-to-build-1)
+    3. [V2.0](#v20)
+        1. [Changes](#changes-1)
+        2. [Electrical diagram](#electrical-diagram-2)
 
 ## About
 
