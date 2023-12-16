@@ -13,7 +13,8 @@
 > Because of this, the frontend documentation is also not finished yet.  
 > You can find the frontend code in the [feature/frontend](https://github.com/vives-project-xp/MusicLightTiles/tree/feature/frontend) branch.  
 
-The frontend is an application that allows the user to control the tiles and the server.  
+The frontend is an application that allows the user to control the tiles via the server.
+Because of this, the user can control multiple tiles at once without having to enter any commands.
 It is made to be web first, but it can also be used as an android or desktop application.  
 
 ## Prerequisites
