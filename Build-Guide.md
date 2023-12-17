@@ -76,7 +76,7 @@ This cost can be reduced by buying some parts in bulk.
 
 ### Electrical diagram
 
-[[https://github.com/vives-project-xp/MusicLightTiles/blob/develop/img/electrical_diagram_v1.5.png|alt=Electrical diagram]]
+[[https://github.com/vives-project-xp/MusicLightTiles/blob/main/img/electrical_diagram_v1.5.png|alt=Electrical diagram]]
 
 ### Needed tools
 
@@ -151,7 +151,7 @@ In this new file, you will need to change the following values:
 - `ssid`: The name of the WiFi network you want to connect to.
 - `password`: The password of the WiFi network you want to connect to.
 
-If you intend to use the [MQTT](TODO: ADD LINK TO README SECTION) mode, you will also need to change the following values:
+If you intend to use the [MQTT](https://github.com/vives-project-xp/MusicLightTiles?tab=readme-ov-file#mqtt-mode) mode, you will also need to change the following values:
 
 - `mqtt_server`: The IP address or hostname of the MQTT server.
 - `mqtt_port`: The port of the MQTT server.
@@ -186,7 +186,7 @@ You may now go to the next section to learn how to deploy the server.
 
 > [!NOTE]
 > If you only want to use the tiles in DEMO mode, you can skip this section.  
-> More info about the different modes can be found [here](TODO: ADD LINK TO README SECTION).  
+> More info about the different modes can be found [here](https://github.com/vives-project-xp/MusicLightTiles?tab=readme-ov-file#modes).  
 
 > [!IMPORTANT]
 > This project only has a backend api for the moment, as the frontend is still in development.  
@@ -242,7 +242,7 @@ If you have any questions, look at the [F.A.Q.](#faq) section below, or ask your
 
 > [!NOTE]
 > If you only want to use the tiles in DEMO mode, you can skip this section.  
-> More info about the different modes can be found [here](TODO: ADD LINK TO README SECTION).  
+> More info about the different modes can be found [here](https://github.com/vives-project-xp/MusicLightTiles?tab=readme-ov-file#modes).  
 
 There is a test script in the `scripts` folder of the repository.
 This script can be used to test a tile in MQTT mode and look if it is working correctly.
@@ -302,7 +302,7 @@ If you want to insert a song between two existing songs, you will need to rename
 
 Then, you will need to add the name of the song to the end of the `songs` array in the `src/main.cpp` file (if you add multiple songs, make sure to add them in the same order as the filenames).  
 
-More information about the mp3-player can be found [here](https://github.com/vives-project-xp/MusicLightTiles/blob/develop/docs/Datasheets/MP3_Player.pdf).  
+More information about the mp3-player can be found [here](https://github.com/vives-project-xp/MusicLightTiles/blob/main/docs/Datasheets/MP3_Player.pdf).  
 
 Finally, you will need to rebuild and upload the firmware to the ESP32, as explained in the [Deployment](#deployment) section.  
 

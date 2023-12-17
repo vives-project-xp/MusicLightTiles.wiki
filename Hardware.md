@@ -91,7 +91,7 @@ This cost can be reduced by buying some parts in bulk.
 
 #### Electrical diagram
 
-[[https://github.com/vives-project-xp/MusicLightTiles/blob/develop/img/electrical_diagram_v1.png|alt=Electrical diagram]]
+[[https://github.com/vives-project-xp/MusicLightTiles/blob/main/img/electrical_diagram_v1.png|alt=Electrical diagram]]
 
 #### Needed tools
 
@@ -177,7 +177,7 @@ This cost can be reduced by buying some parts in bulk.
 
 #### Electrical diagram
 
-[[https://github.com/vives-project-xp/MusicLightTiles/blob/develop/img/electrical_diagram_v1.5.png|alt=Electrical diagram]]
+[[https://github.com/vives-project-xp/MusicLightTiles/blob/main/img/electrical_diagram_v1.5.png|alt=Electrical diagram]]
 
 #### Needed tools
 
@@ -236,4 +236,4 @@ You should now have a working tile (hardware only).
 
 #### Electrical diagram
 
-[[https://github.com/vives-project-xp/MusicLightTiles/blob/develop/img/electrical_diagram_v2.png|alt=Electrical diagram]]
+[[https://github.com/vives-project-xp/MusicLightTiles/blob/main/img/electrical_diagram_v2.png|alt=Electrical diagram]]
