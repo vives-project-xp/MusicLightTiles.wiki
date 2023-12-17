@@ -13,8 +13,7 @@ To help you get started, we have split the wiki into 2 different parts:
 
 ## 📄 User documentation
 
-Latest Hardware version: `v1.5`  
-Latest Firmware version: `v1.0`
+![Hardware Version](https://img.shields.io/badge/Hardware-V1.5-0E80C1) ![Firmware Version](https://img.shields.io/badge/Firmware-V1.0-4CC61E)
 
 The user documentation contains all the information you need to know to get started with the project.  
 It contains information about the hardware, firmware, server, etc.  
@@ -23,8 +22,7 @@ The user documentation can be found [here](https://github.com/vives-project-xp/M
 
 ## 📚 Developer documentation
 
-Latest Hardware version: `v2.0`  
-Latest Firmware version: `v1.0`
+![Hardware Version](https://img.shields.io/badge/Hardware-V2.0-FF1000) ![Firmware Version](https://img.shields.io/badge/Firmware-V1.0-4CC61E)
 
 The developer documentation contains all the information you need to know to work on the project.   
 It contains information about the hardware, firmware, server, etc.  
